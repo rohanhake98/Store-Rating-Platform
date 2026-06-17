@@ -25,6 +25,7 @@ const Navbar = () => {
           <div className="flex items-center space-x-4">
             {user ? (
               <>
+                <Link to="/update-password" className="text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">Change Password</Link>
                 <span className="text-gray-700 text-sm">Welcome, <span className="font-semibold">{user.name}</span></span>
                 <button
                   onClick={handleLogout}

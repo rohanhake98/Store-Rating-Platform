@@ -5,8 +5,10 @@ import Navbar from './components/Navbar';
 import LoginPage from './pages/LoginPage';
 import SignupPage from './pages/SignupPage';
 import AdminDashboard from './pages/AdminDashboard';
+import UserDetailPage from './pages/UserDetailPage';
 import StoreListing from './pages/StoreListing';
 import OwnerDashboard from './pages/OwnerDashboard';
+import UpdatePasswordPage from './pages/UpdatePasswordPage';
 
 const ProtectedRoute = ({ children, roles }) => {
   const { user, loading } = useAuth();
@@ -42,6 +44,11 @@ const App = () => {
                 <AdminDashboard />
               </ProtectedRoute>
             } />
+            <Route path="/admin/users/:id" element={
+              <ProtectedRoute roles={['admin']}>
+                <UserDetailPage />
+              </ProtectedRoute>
+            } />
             
             <Route path="/user" element={
               <ProtectedRoute roles={['normal_user']}>
@@ -52,6 +59,12 @@ const App = () => {
             <Route path="/owner" element={
               <ProtectedRoute roles={['store_owner']}>
                 <OwnerDashboard />
+              </ProtectedRoute>
+            } />
+
+            <Route path="/update-password" element={
+              <ProtectedRoute>
+                <UpdatePasswordPage />
               </ProtectedRoute>
             } />
             

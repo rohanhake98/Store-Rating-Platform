@@ -23,12 +23,15 @@ This file tracks the implementation of the Store Rating Platform as defined in `
     - [x] Setup Tailwind CSS
     - [x] Auth Pages (Login, Signup)
     - [x] Role-based Dashboards (Admin, User, Owner)
+        - [x] User Dashboard (Store Listing)
+        - [x] Store Owner Dashboard
+        - [x] Admin Dashboard: User/Store Tables with filtering/sorting
+        - [x] Admin Dashboard: User Detail Page
     - [x] Store Listing & Rating System
     - [x] Form Validation (React Hook Form + Zod/Yup)
-- [x] Testing & Validation
-    - [x] API Testing with Postman
-    - [x] Frontend integration testing
-    - [x] Verification of all PRD rules (Name length, etc.)
+    - [x] Update Password Page (UI)
+- [x] Documentation
+    - [x] Create README.md with setup instructions
 
 ## Rules Compliance Checklist
 
